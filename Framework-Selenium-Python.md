@@ -9,3 +9,5 @@
 |Behavior Driven Development (BDD)|Behave|
 |Design Pattern| Page object model (POM)|
 |Report|Allure-Behave| 
+
++[allure-report](allure-report)
