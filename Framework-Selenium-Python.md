@@ -10,4 +10,7 @@
 |Design Pattern| Page object model (POM)|
 |Report|Allure-Behave| 
 
+#Project Structor 
+
+
 +[allure-report](allure-report)
