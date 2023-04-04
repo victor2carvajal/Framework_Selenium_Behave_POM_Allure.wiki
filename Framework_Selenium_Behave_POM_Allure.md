@@ -1,6 +1,6 @@
-## This article outlines a robust framework for conducting web automation testing using Python, providing a comprehensive overview of the process.
+**This article outlines a robust framework for conducting web automation testing using Python, providing a comprehensive overview of the process.**
 
-### Elements 
+**Elements**
 
 |Frame|Name/version|
 |-----|:----------:|
